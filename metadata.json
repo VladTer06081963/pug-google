@@ -1,0 +1,5 @@
+{
+  "name": "PugMaster AI",
+  "description": "An intelligent coding assistant specialized in the Pug template engine, powered by Google Gemini.",
+  "requestFramePermissions": []
+}
